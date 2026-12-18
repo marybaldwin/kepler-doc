@@ -2,7 +2,7 @@
 
 **Date prepared:** 18 December 2026  
 **Candidate:** E — “Declared Changes, Open to Shared Infrastructure”  
-**Status:** Mary submitted a rating of **6/10**. The saved feedback below remains a draft of the rationale and suggested comments; the exact text submitted and whether a blocking objection was selected are not known. The source pasted by Mary contains the complete candidate and response form.
+**Status:** Mary submitted a rating of **6/10 without written feedback**. The rationale and comments below are review notes prepared after submission; they were not sent to GSF. No blocking objection or comment was submitted. The source pasted by Mary contains the complete candidate and response form.
 
 **Source:** GSF Assemblies Topic 2 page, “Deliberate: Round 3,” pasted by Mary on 18 December 2026. Round 3 asks for a rating and feedback. No deadline was visible in the pasted page.
 
@@ -12,7 +12,7 @@ Candidate E resolves several material Round 2 concerns: it separates SCI method 
 
 I would hold it at 6 because the example makes a stronger causal claim than the candidate's own comparison caveat supports, and the shared-infrastructure path risks being read as service-level evidence when it is only node-level evidence without attribution. Build identity and deployment changes also need clearer treatment in the comparison example.
 
-## Draft feedback for the form
+## Review notes prepared after submission (not sent)
 
 The candidate is substantially stronger. I support separating the SCI method from nature, keeping build identity separate from `service.version`, requiring immutable input references, declaring count inclusions, and allowing values from environments where the producer cannot see every infrastructure detail. The uncertainty bound is appropriately informational and carries an origin rather than acting as a confidence score.
 
@@ -22,11 +22,12 @@ Please also distinguish shared-node observations from values attributable to a n
 
 Finally, the example says a rebuild within release 2.4 does not reset the baseline, while a reading spanning it credits the release and rebuild together. Please state that a period spanning a build or rollout change cannot isolate the release effect; either compare periods tied to a single build or report the combined change without assigning it to the release alone. Also clarify whether an infrastructure change event makes a comparison interpretable or actually permits a comparison across different infrastructure; the current “blocks the reading unless a stated change event records it” could be read both ways.
 
-## Blocking objection draft
+## Submission record
 
-**Blocking objection:** Yes, unless the release example's causal wording is corrected. The candidate itself says matching declarations do not prove cause, yet then claims the reduction is attributable to the release; change this to a qualified comparison claim that allows for run-to-run variation and other uncontrolled causes.
-
-The saved draft proposes a blocking objection to the causal wording. The actual blocking-objection selection and submitted comment are unknown; do not assume they matched this draft.
+- Rating submitted: **6/10**.
+- Written feedback submitted: **None**.
+- Blocking objection submitted: **No**.
+- The comments below were prepared after submission and should not be represented as feedback GSF received.
 
 ## Review notes
 
